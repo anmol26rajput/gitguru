@@ -6,9 +6,6 @@
 
 ![GitGuru demo: pick a repo, ask a question, get a cited answer, open the code, see the diagram](assets/demo.gif)
 
-Live demo: https://<your-app>.vercel.app
-<!-- Owner: replace https://<your-app>.vercel.app with your real Vercel URL once the web app is deployed. -->
-
 ## What it does
 
 - **Cited answers.** Every claim in an answer carries a number like `[2]`. Each number maps to a file and a line range, such as `src/requests/sessions.py:752-829`. If the code does not contain the answer, GitGuru says so. It does not guess.
